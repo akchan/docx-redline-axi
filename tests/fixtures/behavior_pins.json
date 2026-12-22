@@ -1,0 +1,725 @@
+{
+ "apply.result": {
+  "schema_version": 10,
+  "tool": "docx-redline-axi",
+  "source": "<TMP>/pins.docx",
+  "findings": "<TMP>/pins.jsonl",
+  "out": "<TMP>/out.docx",
+  "author": "Bench",
+  "date": "2026-01-01T00:00:00Z",
+  "split": "char",
+  "counts": {
+   "records": 34,
+   "applied": 15,
+   "skipped": 19,
+   "hunks": 18,
+   "by_reason": {
+    "ambiguous": 1,
+    "conflict": 3,
+    "crosses_paragraph": 1,
+    "invalid_record": 7,
+    "no_change": 2,
+    "not_found": 3,
+    "spans_inline_object": 1,
+    "unsplittable_container": 1
+   }
+  },
+  "verification": {
+   "reversible": true,
+   "insertions_independent": true,
+   "other_revisions_preserved": true,
+   "revisions_wellformed": true,
+   "media_preserved": true,
+   "matches_intent": true,
+   "source_unchanged": true
+  },
+  "notes": [
+   "key(s) not in the contract were carried through unread: 'replace' on record(s) 27; 'replace_al' on record(s) 26; 'search' on record(s) 27; 'severity' on record(s) 26",
+   "p11: the mc:Fallback copy reads '別の箱の文学。' rather than '別の箱の文字。' and was left unchanged"
+  ],
+  "records": [
+   {
+    "index": 0,
+    "old_text": "名前はまだ無い",
+    "new_text": "名前はもう有る",
+    "status": "applied",
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 0,
+      "locator": "p0:11-15",
+      "start": 11,
+      "end": 15,
+      "delete": "まだ無い",
+      "insert": "もう有る",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 4,
+        "kind": "baseline"
+       }
+      ]
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 1,
+    "old_text": "10mm3で",
+    "new_text": "20mm3で",
+    "status": "applied",
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 1,
+      "locator": "p1:3-4",
+      "start": 3,
+      "end": 4,
+      "delete": "1",
+      "insert": "2",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 1,
+        "kind": "baseline"
+       }
+      ]
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 2,
+    "old_text": "mm3と",
+    "new_text": "mm<sup>3</sup>と",
+    "status": "applied",
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 2,
+      "locator": "p2:5-6",
+      "start": 5,
+      "end": 6,
+      "delete": "3",
+      "insert": "3",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 1,
+        "kind": "superscript"
+       }
+      ]
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 3,
+    "old_text": "献12に",
+    "new_text": "献1,2に",
+    "status": "applied",
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 3,
+      "locator": "p3:3-3",
+      "start": 3,
+      "end": 3,
+      "delete": "",
+      "insert": ",",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 1,
+        "kind": "superscript"
+       }
+      ]
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 4,
+    "old_text": "注aを",
+    "new_text": "注<plain>a</plain>を",
+    "status": "applied",
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 4,
+      "locator": "p4:1-2",
+      "start": 1,
+      "end": 2,
+      "delete": "a",
+      "insert": "a",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 1,
+        "kind": "baseline"
+       }
+      ]
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 5,
+    "old_text": "H2O",
+    "new_text": "H2O",
+    "status": "skipped",
+    "reason": "no_change",
+    "detail": "the text and its formatting already match 'new_text'",
+    "matches": 1,
+    "occurrences": [
+     {
+      "paragraph": 5,
+      "locator": "p5:2-5",
+      "start": 2,
+      "end": 5,
+      "before": "水は",
+      "match": "H2O",
+      "after": "と書く。"
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 6,
+    "old_text": "献7。",
+    "new_text": "献7a。",
+    "status": "applied",
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 6,
+      "locator": "p6:6-6",
+      "start": 6,
+      "end": 6,
+      "delete": "",
+      "insert": "a",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 1,
+        "kind": "baseline"
+       }
+      ]
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 7,
+    "old_text": "表の中",
+    "new_text": "表中",
+    "status": "applied",
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 7,
+      "locator": "p7:1-2",
+      "start": 1,
+      "end": 2,
+      "delete": "の",
+      "insert": ""
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 8,
+    "old_text": "箱の中",
+    "new_text": "箱内",
+    "status": "applied",
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 9,
+      "locator": "p9:1-3",
+      "start": 1,
+      "end": 3,
+      "delete": "の中",
+      "insert": "内",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 1,
+        "kind": "baseline"
+       }
+      ]
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 9,
+    "old_text": "別の箱",
+    "new_text": "他の箱",
+    "status": "applied",
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 11,
+      "locator": "p11:0-1",
+      "start": 0,
+      "end": 1,
+      "delete": "別",
+      "insert": "他",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 1,
+        "kind": "baseline"
+       }
+      ]
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 10,
+    "old_text": "選択肢の",
+    "new_text": "選択の",
+    "status": "applied",
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 12,
+      "locator": "p12:2-3",
+      "start": 2,
+      "end": 3,
+      "delete": "肢",
+      "insert": ""
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 11,
+    "old_text": "繰り返し",
+    "new_text": "くりかえし",
+    "status": "applied",
+    "replace_all": true,
+    "matches": 2,
+    "hunks": [
+     {
+      "paragraph": 13,
+      "locator": "p13:0-1",
+      "start": 0,
+      "end": 1,
+      "delete": "繰",
+      "insert": "く",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 1,
+        "kind": "baseline"
+       }
+      ]
+     },
+     {
+      "paragraph": 13,
+      "locator": "p13:2-3",
+      "start": 2,
+      "end": 3,
+      "delete": "返",
+      "insert": "かえ",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 2,
+        "kind": "baseline"
+       }
+      ]
+     },
+     {
+      "paragraph": 13,
+      "locator": "p13:5-6",
+      "start": 5,
+      "end": 6,
+      "delete": "繰",
+      "insert": "く",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 1,
+        "kind": "baseline"
+       }
+      ]
+     },
+     {
+      "paragraph": 13,
+      "locator": "p13:7-8",
+      "start": 7,
+      "end": 8,
+      "delete": "返",
+      "insert": "かえ",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 2,
+        "kind": "baseline"
+       }
+      ]
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 12,
+    "old_text": "同じ語",
+    "new_text": "同一の語",
+    "status": "skipped",
+    "reason": "ambiguous",
+    "detail": "2 occurrences; extend 'old_text' with surrounding text to make it unique, narrow 'scope', or set \"replace_all\": true",
+    "matches": 2,
+    "occurrences": [
+     {
+      "paragraph": 14,
+      "locator": "p14:0-3",
+      "start": 0,
+      "end": 3,
+      "before": "",
+      "match": "同じ語",
+      "after": "と同じ語。"
+     },
+     {
+      "paragraph": 14,
+      "locator": "p14:4-7",
+      "start": 4,
+      "end": 7,
+      "before": "同じ語と",
+      "match": "同じ語",
+      "after": "。"
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 13,
+    "old_text": "ええ",
+    "new_text": "えー",
+    "status": "skipped",
+    "replace_all": true,
+    "reason": "conflict",
+    "detail": "the 2 matches of 'old_text' overlap each other; extend 'old_text' so its occurrences are disjoint",
+    "matches": 2,
+    "occurrences": [
+     {
+      "paragraph": 15,
+      "locator": "p15:0-2",
+      "start": 0,
+      "end": 2,
+      "before": "",
+      "match": "ええ",
+      "after": "え"
+     },
+     {
+      "paragraph": 15,
+      "locator": "p15:1-3",
+      "start": 1,
+      "end": 3,
+      "before": "え",
+      "match": "ええ",
+      "after": ""
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 14,
+    "old_text": "範囲の語",
+    "new_text": "範囲内の語",
+    "status": "applied",
+    "scope": "p17",
+    "out_of_scope": 1,
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 17,
+      "locator": "p17:2-2",
+      "start": 2,
+      "end": 2,
+      "delete": "",
+      "insert": "内",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 1,
+        "kind": "baseline"
+       }
+      ]
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 15,
+    "old_text": "範囲の語",
+    "new_text": "範囲外の語",
+    "status": "skipped",
+    "scope": "p999",
+    "out_of_scope": 2,
+    "reason": "not_found",
+    "detail": "2 occurrence(s) in the document, none inside scope p999",
+    "matches": 0,
+    "split": "char"
+   },
+   {
+    "index": 16,
+    "old_text": "繰り返し",
+    "new_text": "x",
+    "status": "skipped",
+    "scope": "p0-2,p20-",
+    "out_of_scope": 2,
+    "reason": "not_found",
+    "detail": "2 occurrence(s) in the document, none inside scope p0-2,p20-",
+    "matches": 0,
+    "split": "char"
+   },
+   {
+    "index": 17,
+    "old_text": "前\t後",
+    "new_text": "前後",
+    "status": "skipped",
+    "reason": "spans_inline_object",
+    "detail": "match spans a tab, line break, image, field or footnote mark",
+    "matches": 1,
+    "occurrences": [
+     {
+      "paragraph": 18,
+      "locator": "p18:0-3",
+      "start": 0,
+      "end": 3,
+      "before": "",
+      "match": "前\t後",
+      "after": "の文。"
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 18,
+    "old_text": "衝突する",
+    "new_text": "ぶつかる",
+    "status": "skipped",
+    "reason": "conflict",
+    "detail": "overlaps record(s) 19",
+    "matches": 1,
+    "split": "char"
+   },
+   {
+    "index": 19,
+    "old_text": "する文",
+    "new_text": "した文",
+    "status": "skipped",
+    "reason": "conflict",
+    "detail": "overlaps record(s) 18",
+    "matches": 1,
+    "split": "char"
+   },
+   {
+    "index": 20,
+    "old_text": "の挿",
+    "new_text": "の大挿",
+    "status": "applied",
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 20,
+      "locator": "p20:5-5",
+      "start": 5,
+      "end": 5,
+      "delete": "",
+      "insert": "大",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 1,
+        "kind": "baseline"
+       }
+      ]
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 21,
+    "old_text": "挿入文",
+    "new_text": "挿文",
+    "status": "applied",
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 20,
+      "locator": "p20:6-7",
+      "start": 6,
+      "end": 7,
+      "delete": "入",
+      "insert": ""
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 22,
+    "old_text": "欄内の",
+    "new_text": "欄内での",
+    "status": "skipped",
+    "reason": "unsplittable_container",
+    "detail": "the insertion point sits inside an existing revision (w:ins or w:moveTo, by any author -- an earlier revision under our own author name is just as rejectable) behind w:fldSimple, which cannot be split without changing the document structure",
+    "matches": 1,
+    "occurrences": [
+     {
+      "paragraph": 21,
+      "locator": "p21:0-3",
+      "start": 0,
+      "end": 3,
+      "before": "",
+      "match": "欄内の",
+      "after": "文字"
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 23,
+    "old_text": "吾輩は",
+    "new_text": "吾輩は",
+    "status": "skipped",
+    "reason": "no_change",
+    "detail": "the text and its formatting already match 'new_text'",
+    "matches": 1,
+    "occurrences": [
+     {
+      "paragraph": 0,
+      "locator": "p0:0-3",
+      "start": 0,
+      "end": 3,
+      "before": "",
+      "match": "吾輩は",
+      "after": "猫である。名前はまだ無い。"
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 24,
+    "old_text": "存在しない語",
+    "new_text": "x",
+    "status": "skipped",
+    "reason": "not_found",
+    "detail": "no occurrence in the accepted-view text",
+    "matches": 0,
+    "split": "char"
+   },
+   {
+    "index": 25,
+    "old_text": "無関係",
+    "new_text": "<sup>x",
+    "status": "skipped",
+    "reason": "invalid_record",
+    "detail": "line 28: unclosed tag <sup>",
+    "matches": 0
+   },
+   {
+    "index": 26,
+    "old_text": "無関係",
+    "new_text": "無関心",
+    "status": "applied",
+    "ignored_keys": [
+     "replace_al",
+     "severity"
+    ],
+    "matches": 1,
+    "hunks": [
+     {
+      "paragraph": 23,
+      "locator": "p23:2-3",
+      "start": 2,
+      "end": 3,
+      "delete": "係",
+      "insert": "心",
+      "insert_format": [
+       {
+        "start": 0,
+        "end": 1,
+        "kind": "baseline"
+       }
+      ]
+     }
+    ],
+    "split": "char"
+   },
+   {
+    "index": 27,
+    "old_text": "None",
+    "new_text": "None",
+    "status": "skipped",
+    "ignored_keys": [
+     "replace",
+     "search"
+    ],
+    "reason": "invalid_record",
+    "detail": "line 30: 'old_text' is missing or not a string",
+    "matches": 0
+   },
+   {
+    "index": 28,
+    "old_text": "古い",
+    "new_text": "新しい",
+    "status": "skipped",
+    "reason": "invalid_record",
+    "detail": "line 31: 'replace_all' must be a boolean",
+    "matches": 0
+   },
+   {
+    "index": 29,
+    "old_text": "古い",
+    "new_text": "新\u0001しい",
+    "status": "skipped",
+    "reason": "invalid_record",
+    "detail": "line 32: control character(s) not allowed: U+0001",
+    "matches": 0
+   },
+   {
+    "index": 30,
+    "old_text": "古い\n",
+    "new_text": "新しい",
+    "status": "skipped",
+    "reason": "crosses_paragraph",
+    "detail": "line 33: old_text/new_text must stay inside a single paragraph (line break found)",
+    "matches": 0
+   },
+   {
+    "index": 31,
+    "old_text": "",
+    "new_text": "x",
+    "status": "skipped",
+    "reason": "invalid_record",
+    "detail": "line 34: 'old_text' must not be empty",
+    "matches": 0
+   },
+   {
+    "index": 32,
+    "old_text": "",
+    "new_text": "",
+    "status": "skipped",
+    "reason": "invalid_record",
+    "detail": "line 35: record is not an object",
+    "matches": 0
+   },
+   {
+    "index": 33,
+    "old_text": "",
+    "new_text": "",
+    "status": "skipped",
+    "reason": "invalid_record",
+    "detail": "line 36: invalid JSON (Expecting property name enclosed in double quotes)",
+    "matches": 0
+   }
+  ]
+ },
+ "apply.document": "[\"[Content_Types].xml\", \"_rels/.rels\", \"word/document.xml\", \"word/media/image1.png\"]\n<w:document xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\"><w:body><w:p w14:paraId=\"1A2B3C4D\"><w:r><w:t xml:space=\"preserve\">吾輩は猫である。名前は</w:t></w:r><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"907\"><w:r><w:delText xml:space=\"preserve\">まだ無い</w:delText></w:r></w:del><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"906\"><w:r><w:t>もう有る</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">。</w:t></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">体積は</w:t></w:r><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"909\"><w:r><w:delText xml:space=\"preserve\">1</w:delText></w:r></w:del><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"908\"><w:r><w:t>2</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">0mm</w:t></w:r><w:r><w:rPr><w:vertAlign w:val=\"superscript\"></w:vertAlign></w:rPr><w:t xml:space=\"preserve\">3</w:t></w:r><w:r><w:t xml:space=\"preserve\">である。</w:t></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">単位はmm</w:t></w:r><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"911\"><w:r><w:delText xml:space=\"preserve\">3</w:delText></w:r></w:del><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"910\"><w:r><w:rPr><w:vertAlign w:val=\"superscript\"></w:vertAlign></w:rPr><w:t>3</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">とする。</w:t></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">文献</w:t></w:r><w:r><w:rPr><w:vertAlign w:val=\"superscript\"></w:vertAlign></w:rPr><w:t xml:space=\"preserve\">1</w:t></w:r><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"912\"><w:r><w:rPr><w:vertAlign w:val=\"superscript\"></w:vertAlign></w:rPr><w:t>,</w:t></w:r></w:ins><w:r><w:rPr><w:vertAlign w:val=\"superscript\"></w:vertAlign></w:rPr><w:t xml:space=\"preserve\">2</w:t></w:r><w:r><w:t xml:space=\"preserve\">によると、</w:t></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">注</w:t></w:r><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"914\"><w:r><w:rPr><w:vertAlign w:val=\"superscript\"></w:vertAlign></w:rPr><w:delText xml:space=\"preserve\">a</w:delText></w:r></w:del><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"913\"><w:r><w:t>a</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">を参照。</w:t></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">水はH</w:t></w:r><w:r><w:rPr><w:vertAlign w:val=\"subscript\"></w:vertAlign></w:rPr><w:t xml:space=\"preserve\">2</w:t></w:r><w:r><w:t xml:space=\"preserve\">Oと書く。</w:t></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">末尾の文献</w:t></w:r><w:r><w:rPr><w:vertAlign w:val=\"superscript\"></w:vertAlign></w:rPr><w:t xml:space=\"preserve\">7</w:t></w:r><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"915\"><w:r><w:t>a</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">。</w:t></w:r></w:p><w:tbl><w:tr><w:tc><w:p><w:r><w:t xml:space=\"preserve\">表</w:t></w:r><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"916\"><w:r><w:delText xml:space=\"preserve\">の</w:delText></w:r></w:del><w:r><w:t xml:space=\"preserve\">中の文章です。</w:t></w:r></w:p></w:tc></w:tr></w:tbl><w:p><w:r><w:t xml:space=\"preserve\">図の説明</w:t></w:r><w:r><mc:AlternateContent><mc:Choice Requires=\"wps\"><w:drawing><w:txbxContent><w:p><w:r><w:t xml:space=\"preserve\">箱</w:t></w:r><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"918\"><w:r><w:delText xml:space=\"preserve\">の中</w:delText></w:r></w:del><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"917\"><w:r><w:t>内</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">の文字です。</w:t></w:r></w:p></w:txbxContent></w:drawing></mc:Choice><mc:Fallback><w:pict><w:txbxContent><w:p><w:r><w:t xml:space=\"preserve\">箱</w:t></w:r><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"920\"><w:r><w:delText xml:space=\"preserve\">の中</w:delText></w:r></w:del><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"919\"><w:r><w:t>内</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">の文字です。</w:t></w:r></w:p></w:txbxContent></w:pict></mc:Fallback></mc:AlternateContent></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">別図</w:t></w:r><w:r><mc:AlternateContent><mc:Choice Requires=\"wps\"><w:drawing><w:txbxContent><w:p><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"922\"><w:r><w:delText xml:space=\"preserve\">別</w:delText></w:r></w:del><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"921\"><w:r><w:t>他</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">の箱の文字。</w:t></w:r></w:p></w:txbxContent></w:drawing></mc:Choice><mc:Fallback><w:pict><w:txbxContent><w:p><w:r><w:t xml:space=\"preserve\">別の箱の文学。</w:t></w:r></w:p></w:txbxContent></w:pict></mc:Fallback></mc:AlternateContent></w:r></w:p><w:p><mc:AlternateContent><mc:Choice><w:r><w:t xml:space=\"preserve\">選択</w:t></w:r><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"923\"><w:r><w:delText xml:space=\"preserve\">肢</w:delText></w:r></w:del><w:r><w:t xml:space=\"preserve\">の文字</w:t></w:r></mc:Choice><mc:Fallback><w:r><w:t xml:space=\"preserve\">代替の文字</w:t></w:r></mc:Fallback></mc:AlternateContent></w:p><w:p><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"931\"><w:r><w:delText xml:space=\"preserve\">繰</w:delText></w:r></w:del><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"930\"><w:r><w:t>く</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">り</w:t></w:r><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"929\"><w:r><w:delText xml:space=\"preserve\">返</w:delText></w:r></w:del><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"928\"><w:r><w:t>かえ</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">し、</w:t></w:r><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"927\"><w:r><w:delText xml:space=\"preserve\">繰</w:delText></w:r></w:del><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"926\"><w:r><w:t>く</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">り</w:t></w:r><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"925\"><w:r><w:delText xml:space=\"preserve\">返</w:delText></w:r></w:del><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"924\"><w:r><w:t>かえ</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">し。</w:t></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">同じ語と同じ語。</w:t></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">えええ</w:t></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">範囲の語。</w:t></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">範囲</w:t></w:r><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"932\"><w:r><w:t>内</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">の語。</w:t></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">前</w:t></w:r><w:r><w:tab></w:tab></w:r><w:r><w:t xml:space=\"preserve\">後の文。</w:t></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">衝突する文章。</w:t></w:r></w:p><w:p><w:r><w:t xml:space=\"preserve\">前文</w:t></w:r><w:ins w:author=\"他人\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"901\"><w:r><w:t xml:space=\"preserve\">他人の</w:t></w:r></w:ins><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"935\"><w:r><w:t>大</w:t></w:r></w:ins><w:ins w:author=\"他人\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"934\"><w:r><w:t xml:space=\"preserve\">挿</w:t></w:r><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"933\"><w:r><w:delText xml:space=\"preserve\">入</w:delText></w:r></w:del><w:r><w:t xml:space=\"preserve\">文</w:t></w:r></w:ins><w:del w:author=\"他人\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"902\"><w:r><w:delText xml:space=\"preserve\">消された</w:delText></w:r></w:del><w:r><w:t xml:space=\"preserve\">後文。</w:t></w:r></w:p><w:p><w:ins w:author=\"他人\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"903\"><w:fldSimple w:instr=\"PAGE\"><w:r><w:t xml:space=\"preserve\">欄内の文字</w:t></w:r></w:fldSimple></w:ins></w:p><w:p><w:r><w:t xml:space=\"preserve\">古い</w:t></w:r><w:ins w:author=\"他人\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"904\"><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"905\"><w:r><w:t xml:space=\"preserve\">入れ子</w:t></w:r></w:ins></w:ins></w:p><w:p><w:r><w:t xml:space=\"preserve\">無関</w:t></w:r><w:del w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"937\"><w:r><w:delText xml:space=\"preserve\">係</w:delText></w:r></w:del><w:ins w:author=\"Bench\" w:date=\"2026-01-01T00:00:00Z\" w:id=\"936\"><w:r><w:t>心</w:t></w:r></w:ins><w:r><w:t xml:space=\"preserve\">な最後の段落。</w:t></w:r></w:p><w:sectPr></w:sectPr></w:body></w:document>"
+}
