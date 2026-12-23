@@ -41,7 +41,7 @@ npx skills add akchan/docx-redline-axi --skill docx-redline-axi
 
 ## Two ways to edit
 
-Write the corrections as [findings](docs/findings.md), one JSON object per line, when there is a list of them.
+Write the corrections as [findings](https://github.com/akchan/docx-redline-axi/blob/main/docs/findings.md), one JSON object per line, when there is a list of them.
 
 ```jsonl
 {"old_text":"The results shows","new_text":"The results show"}
@@ -61,7 +61,7 @@ Citations, images, tabs and other inline objects appear in the extract as tokens
 
 ## Word or character
 
-Changes are marked by whole words. In Chinese, Japanese and Korean text, each character counts as a word. `--split cjk` compares records that contain such text character by character throughout, including the Latin words and numbers in them, and `--split char` does so for every record. `diff` and `apply` both take the flag; records written by `diff` keep the unit chosen there. A `split` key on a [finding](docs/findings.md) overrides it for that record.
+Changes are marked by whole words. In Chinese, Japanese and Korean text, each character counts as a word. `--split cjk` compares records that contain such text character by character throughout, including the Latin words and numbers in them, and `--split char` does so for every record. `diff` and `apply` both take the flag; records written by `diff` keep the unit chosen there. A `split` key on a [finding](https://github.com/akchan/docx-redline-axi/blob/main/docs/findings.md) overrides it for that record.
 
 ## Commands
 
