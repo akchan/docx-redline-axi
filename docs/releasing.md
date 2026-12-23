@@ -1,8 +1,11 @@
 # Releasing
 
-1. Set `__version__` in `src/docx_redline_axi/__init__.py`, commit, and tag the commit `vX.Y.Z`.
-2. `rm -rf dist && uv build && uv publish`.
-3. Check the release from outside the repository: `uvx docx-redline-axi@X.Y.Z --version`.
+1. Set `__version__` in `src/docx_redline_axi/__init__.py`, commit, push, and wait for the tests to pass.
+2. Tag that commit `vX.Y.Z` and push the tag. `.github/workflows/publish.yml` checks that the tag matches `__version__`, runs the tests and builds the package.
+3. Approve the `pypi` deployment on the run's page in GitHub Actions. The package is then uploaded to PyPI, where a version cannot be replaced.
+4. Check the release from outside the repository: `uvx docx-redline-axi@X.Y.Z --version`.
+
+PyPI trusts this workflow by repository, file name (`publish.yml`) and environment (`pypi`), so renaming any of them needs the same change in the project's publishing settings on PyPI.
 
 ## AXI catalog entry
 
