@@ -128,6 +128,28 @@ def test_project_scope_stays_in_the_project(home, monkeypatch):
     assert not (home / ".claude").exists()
 
 
+@pytest.mark.parametrize("linked", ["file", "folder"])
+def test_a_project_link_cannot_redirect_a_write(home, monkeypatch, linked):
+    project, outside = home / "work", home / "outside"
+    project.mkdir()
+    outside.mkdir()
+    settings = outside / "settings.json"
+    settings.write_text("{}")
+    if linked == "file":
+        (project / ".claude").mkdir()
+        (project / ".claude" / "settings.json").symlink_to(settings)
+    else:
+        (project / ".claude").symlink_to(outside)
+    (project / ".opencode" / "plugins").mkdir(parents=True)
+    (project / ".opencode" / "plugins" / "docx-redline-axi.js").symlink_to(outside / "new.js")
+    monkeypatch.chdir(project)
+    with pytest.raises(AxiError) as caught:
+        hooks.install({"agent": [], "scope": "project"})
+    rows = {row["agent"]: row["state"] for row in caught.value.extra["hooks"]}
+    assert rows == {"claude": "failed", "codex": "installed", "opencode": "failed"}
+    assert settings.read_text() == "{}" and not (outside / "new.js").exists()
+
+
 def test_a_temporary_uvx_environment_is_refused(home, monkeypatch):
     temporary = home / ".cache" / "uv" / "archive-v0" / "x" / "bin" / "docx-redline-axi"
     temporary.parent.mkdir(parents=True)

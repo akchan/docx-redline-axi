@@ -255,12 +255,24 @@ def _read_plugin(path: Path) -> str | None:
 # --- commands ----------------------------------------------------------------
 
 
+def _refuse_escape(path: Path) -> None:
+    """A cloned project could hold a symlink that points a write at a file elsewhere."""
+    if not Path(os.path.realpath(path)).is_relative_to(os.path.realpath(Path.cwd())):
+        raise AxiError(
+            f"{short_path(path)} is a link that leads out of this project",
+            "INVALID_SETTINGS",
+            ["replace the link with a real file, or use --scope user; nothing was changed there"],
+        )
+
+
 def _each(args: dict, act: Callable[[str, Targets], str]) -> dict:
     """Run ``act`` for each agent.  One agent's broken settings do not stop the others."""
     targets = Targets.of(args["scope"])
     rows, problems = [], []
     for agent in args["agent"] or AGENTS:
         try:
+            if args["scope"] == "project":
+                _refuse_escape(getattr(targets, agent))
             state = act(agent, targets)
         except AxiError as exc:
             state = "failed"
